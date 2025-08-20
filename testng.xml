@@ -1,0 +1,21 @@
+<suite name="Suite1" parallel="tests" thread-count="2">
+    <test name="Run1">
+        <parameter name="order" value="1"/>
+        <classes>
+            <class name="EditOrder"/>
+        </classes>
+    </test>
+
+    <test name="Run2">
+        <parameter name="order" value="2"/>
+        <classes>
+            <class name="EditOrder"/>
+        </classes>
+    </test>
+
+</suite>
+
+
+
+
+
